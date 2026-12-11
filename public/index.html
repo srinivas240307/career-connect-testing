@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerConnect — Find Your Dream Job Today</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Find Your Dream Job Today</h1>
+      <p>Explore thousands of opportunities from top tech companies, startups, and enterprises. Your next career move starts here.</p>
+      <form id="heroSearchForm" class="search-box">
+        <div class="search-input-group">
+          <span>🔍</span>
+          <input type="text" id="heroQuery" placeholder="Job title, skills, or company..." />
+        </div>
+        <div class="search-input-group">
+          <span>📍</span>
+          <input type="text" id="heroLocation" placeholder="City, state, or Remote" />
+        </div>
+        <button type="submit" class="btn btn-primary">Search Jobs</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Website Statistics -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" id="statJobs">--</div>
+          <div class="stat-label">Active Job Openings</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statCompanies">--</div>
+          <div class="stat-label">Companies Hiring</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statCandidates">--</div>
+          <div class="stat-label">Registered Candidates</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Job Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Popular Job Categories</h2>
+          <p class="section-subtitle">Browse roles by industry and specialization</p>
+        </div>
+        <a href="/jobs.html" class="btn btn-outline btn-sm">View All Jobs</a>
+      </div>
+      <div class="grid-4" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Featured & Latest Job Listings -->
+  <section class="section" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Featured & Latest Jobs</h2>
+          <p class="section-subtitle">Hand-picked opportunities from verified employers</p>
+        </div>
+        <a href="/jobs.html" class="btn btn-primary btn-sm">Explore All Jobs</a>
+      </div>
+      <div class="grid-3" id="featuredJobsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Companies Hiring -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Top Companies Hiring</h2>
+          <p class="section-subtitle">Join innovative teams building the future</p>
+        </div>
+      </div>
+      <div class="grid-4" id="companiesGrid"></div>
+    </div>
+  </section>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

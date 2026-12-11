@@ -1,0 +1,345 @@
+{
+  "users": [
+    {
+      "_id": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "name": "Sarah Jenkins",
+      "email": "recruiter@careerconnect.com",
+      "password": "$2b$10$9nPB2nd5pLNDJ5H7JtR3iOpgHK4/YNTW6aqyiAaYP0mdTo/Nnee16",
+      "role": "recruiter",
+      "location": "San Francisco, CA",
+      "companyName": "TechNova Solutions",
+      "companyWebsite": "https://technova.example.com",
+      "companyIndustry": "Cloud & AI Software",
+      "companyDescription": "TechNova builds next-generation cloud infrastructure and developer tools used by thousands of teams worldwide."
+    },
+    {
+      "_id": "566d5a3e-c4bb-4437-980a-fc32761c941c",
+      "name": "Alex Rivera",
+      "email": "seeker@careerconnect.com",
+      "password": "$2b$10$9nPB2nd5pLNDJ5H7JtR3iOpgHK4/YNTW6aqyiAaYP0mdTo/Nnee16",
+      "role": "seeker",
+      "phone": "+1 (555) 234-5678",
+      "location": "Austin, TX",
+      "title": "Full-Stack Software Engineer",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "TypeScript"
+      ],
+      "experience": "3 Years",
+      "bio": "Passionate full-stack developer focused on building clean, scalable web applications and intuitive user interfaces.",
+      "savedJobs": []
+    },
+    {
+      "_id": "dcb95447-632a-42b2-bb35-761654dd4028",
+      "name": "Srinivas",
+      "email": "srinivas240307@gmail.com",
+      "password": "$2b$10$qT5UPMwdaUsgN78fZbdG3.yb0Az6xjZr9jKdq/taAJx2sEYrHGPiq",
+      "role": "seeker",
+      "phone": "",
+      "location": "",
+      "title": "",
+      "skills": [],
+      "experience": "",
+      "bio": "",
+      "resumeUrl": "",
+      "resumeName": "",
+      "savedJobs": [],
+      "companyName": "",
+      "companyWebsite": "",
+      "companyIndustry": "",
+      "companyDescription": "",
+      "createdAt": "2026-12-11T12:35:56.708Z"
+    }
+  ],
+  "jobs": [
+    {
+      "_id": "51ff7cfd-5863-4008-885c-11f65a9761bf",
+      "title": "Senior Frontend Developer",
+      "company": "TechNova Solutions",
+      "companyLogo": "T",
+      "location": "San Francisco, CA (Hybrid)",
+      "category": "Software Engineering",
+      "type": "Full-Time",
+      "experience": "3-5 Years",
+      "salary": "$120,000 - $150,000",
+      "description": "We are looking for a Senior Frontend Developer to lead the design and implementation of our flagship web dashboard. You will collaborate closely with product designers and backend engineers to deliver fast, accessible, and responsive interfaces.",
+      "requirements": [
+        "3+ years of experience with modern JavaScript (ES6+), HTML5, and CSS3",
+        "Strong proficiency in React or Vue.js and state management",
+        "Experience with RESTful APIs and responsive design",
+        "Familiarity with performance optimization and web accessibility"
+      ],
+      "responsibilities": [
+        "Architect and build reusable UI components",
+        "Optimize application performance for maximum speed and scalability",
+        "Mentor junior developers and conduct code reviews",
+        "Collaborate with UX designers to translate wireframes into production code"
+      ],
+      "skills": [
+        "JavaScript",
+        "React",
+        "CSS3",
+        "TypeScript",
+        "REST API"
+      ],
+      "featured": true,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "TechNova Solutions is a fast-growing SaaS company building cloud developer tools.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "d6342f26-7ec8-487d-b4af-450d2760f6d9",
+      "title": "Backend Node.js Engineer",
+      "company": "CloudScale Inc.",
+      "companyLogo": "C",
+      "location": "Remote",
+      "category": "Software Engineering",
+      "type": "Full-Time",
+      "experience": "2-4 Years",
+      "salary": "$110,000 - $135,000",
+      "description": "Join our core platform team to build high-throughput APIs and microservices using Node.js, Express, and MongoDB.",
+      "requirements": [
+        "2+ years of backend development with Node.js and Express",
+        "Solid understanding of MongoDB, indexing, and data modeling",
+        "Experience with JWT authentication and API security best practices"
+      ],
+      "responsibilities": [
+        "Design and maintain scalable RESTful APIs",
+        "Write clean, testable, and well-documented server-side code",
+        "Monitor and improve database query performance"
+      ],
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Docker"
+      ],
+      "featured": true,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "CloudScale Inc. powers distributed data pipelines for enterprise teams.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "58c680e6-09f6-4ceb-9771-844a1acbe1dd",
+      "title": "UI/UX Product Designer",
+      "company": "PixelCraft Studio",
+      "companyLogo": "P",
+      "location": "New York, NY",
+      "category": "Design & Creative",
+      "type": "Full-Time",
+      "experience": "2-5 Years",
+      "salary": "$95,000 - $125,000",
+      "description": "PixelCraft Studio is seeking a creative UI/UX Designer to craft intuitive digital experiences for web and mobile applications.",
+      "requirements": [
+        "Portfolio demonstrating strong UI/UX and visual design skills",
+        "Proficiency in Figma, prototyping, and design systems",
+        "Understanding of user research and usability testing"
+      ],
+      "responsibilities": [
+        "Create wireframes, user flows, and high-fidelity mockups",
+        "Maintain and evolve our component design system",
+        "Conduct user interviews and iterate based on feedback"
+      ],
+      "skills": [
+        "Figma",
+        "UI Design",
+        "UX Research",
+        "Prototyping",
+        "Design Systems"
+      ],
+      "featured": true,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "PixelCraft Studio is a boutique digital product agency.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "2434d18a-98a0-4937-ac93-108d64005422",
+      "title": "Data Analyst Intern",
+      "company": "FinMetric Analytics",
+      "companyLogo": "F",
+      "location": "Chicago, IL",
+      "category": "Data Science",
+      "type": "Internship",
+      "experience": "0-1 Years",
+      "salary": "$28/hr",
+      "description": "Great opportunity for students or recent graduates to gain hands-on experience in data analysis, SQL, and business intelligence.",
+      "requirements": [
+        "Currently pursuing or recently completed a degree in CS, Statistics, or related field",
+        "Basic knowledge of SQL, Python, or Excel",
+        "Strong analytical and problem-solving mindset"
+      ],
+      "responsibilities": [
+        "Clean and analyze datasets to uncover business insights",
+        "Build weekly dashboards and reports for stakeholders",
+        "Assist senior analysts with data modeling tasks"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "Excel",
+        "Data Visualization"
+      ],
+      "featured": true,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "FinMetric Analytics provides financial intelligence for modern startups.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "33e0e2fe-d253-4ff1-a836-f1b48bf073dc",
+      "title": "Digital Marketing Specialist",
+      "company": "GrowthWave Media",
+      "companyLogo": "G",
+      "location": "Austin, TX (Hybrid)",
+      "category": "Marketing",
+      "type": "Part-Time",
+      "experience": "1-3 Years",
+      "salary": "$45,000 - $60,000",
+      "description": "Drive user acquisition and brand awareness through SEO, content marketing, and paid social campaigns.",
+      "requirements": [
+        "1+ years of experience in digital marketing or SEO",
+        "Familiarity with Google Analytics and campaign tracking",
+        "Excellent written communication skills"
+      ],
+      "responsibilities": [
+        "Plan and execute multi-channel marketing campaigns",
+        "Optimize landing pages for conversion and search rankings",
+        "Track KPIs and present monthly growth reports"
+      ],
+      "skills": [
+        "SEO",
+        "Google Analytics",
+        "Content Marketing",
+        "Social Media"
+      ],
+      "featured": false,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "GrowthWave Media helps B2B SaaS brands scale their organic reach.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "7eaa4610-dc5a-4e14-822d-4011ef243214",
+      "title": "DevOps & Cloud Engineer",
+      "company": "SkyNetics",
+      "companyLogo": "S",
+      "location": "Seattle, WA",
+      "category": "Cloud & DevOps",
+      "type": "Full-Time",
+      "experience": "3-6 Years",
+      "salary": "$130,000 - $160,000",
+      "description": "Automate CI/CD pipelines, manage Kubernetes clusters, and ensure 99.99% uptime across our cloud infrastructure.",
+      "requirements": [
+        "Experience with AWS or GCP, Docker, and Kubernetes",
+        "Strong scripting skills in Bash or Python",
+        "Experience with Terraform and CI/CD tools"
+      ],
+      "responsibilities": [
+        "Maintain and scale cloud infrastructure using Infrastructure as Code",
+        "Automate deployment pipelines and monitoring alerts",
+        "Collaborate with engineering teams on security and reliability"
+      ],
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD"
+      ],
+      "featured": false,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "SkyNetics delivers enterprise cloud automation solutions.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "588070de-547c-4263-ae09-1b2c337ffd23",
+      "title": "Product Manager",
+      "company": "TechNova Solutions",
+      "companyLogo": "T",
+      "location": "San Francisco, CA",
+      "category": "Product Management",
+      "type": "Full-Time",
+      "experience": "4+ Years",
+      "salary": "$135,000 - $165,000",
+      "description": "Own the product roadmap for our developer productivity suite. Work with engineering, design, and customers to ship impactful features.",
+      "requirements": [
+        "4+ years of product management experience in B2B SaaS",
+        "Strong analytical skills and customer-centric mindset",
+        "Ability to prioritize ruthlessly and communicate clearly"
+      ],
+      "responsibilities": [
+        "Define product vision, strategy, and quarterly roadmaps",
+        "Write clear product specs and user stories",
+        "Analyze product metrics and drive continuous improvement"
+      ],
+      "skills": [
+        "Product Strategy",
+        "Agile",
+        "User Research",
+        "Roadmapping"
+      ],
+      "featured": false,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "TechNova Solutions is a fast-growing SaaS company building cloud developer tools.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    },
+    {
+      "_id": "61267687-3efd-487f-b5df-4b97216406b1",
+      "title": "Frontend Web Developer Intern",
+      "company": "PixelCraft Studio",
+      "companyLogo": "P",
+      "location": "Remote",
+      "category": "Software Engineering",
+      "type": "Internship",
+      "experience": "0-1 Years",
+      "salary": "$25/hr",
+      "description": "Work alongside senior engineers to build responsive websites and interactive UI components using HTML, CSS, and JavaScript.",
+      "requirements": [
+        "Solid understanding of HTML, CSS, and vanilla JavaScript",
+        "Eagerness to learn modern web frameworks and Git workflows",
+        "Attention to visual detail"
+      ],
+      "responsibilities": [
+        "Implement responsive page layouts from Figma designs",
+        "Fix UI bugs and improve cross-browser compatibility",
+        "Participate in daily standups and code reviews"
+      ],
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Git"
+      ],
+      "featured": false,
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "companyInfo": "PixelCraft Studio is a boutique digital product agency.",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "6871d13e-ed38-4b15-8a83-6bc542b27b68",
+      "jobId": "51ff7cfd-5863-4008-885c-11f65a9761bf",
+      "seekerId": "dcb95447-632a-42b2-bb35-761654dd4028",
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "status": "Pending",
+      "coverNote": "Applied via CareerConnect",
+      "resumeUrl": "",
+      "resumeName": "",
+      "createdAt": "2026-12-11T12:36:09.324Z"
+    },
+    {
+      "_id": "27027671-ac0a-4fc4-9ce9-becb5aceba66",
+      "jobId": "51ff7cfd-5863-4008-885c-11f65a9761bf",
+      "seekerId": "566d5a3e-c4bb-4437-980a-fc32761c941c",
+      "recruiterId": "0c0740a0-967d-4e3a-87df-4e3b35e77e9b",
+      "status": "Shortlisted",
+      "coverNote": "Excited to bring my 3 years of React and frontend architecture experience to TechNova!",
+      "resumeUrl": "",
+      "resumeName": "",
+      "createdAt": "2026-12-11T12:27:31.347Z"
+    }
+  ]
+}
